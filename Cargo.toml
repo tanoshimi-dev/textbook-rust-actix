@@ -50,5 +50,14 @@ jsonwebtoken = "9.3"
 # Async runtime
 futures = "0.3"
 
+# Random generation
+rand = "0.8"
+
+# Hex encoding
+hex = "0.4"
+
+# Time for cookies
+time = "0.3"
+
 [dev-dependencies]
 actix-test = "0.1"
